@@ -26,3 +26,4 @@
 /home/stlr/RiderProjects/conv/conv.Server/obj/Debug/net10.0/conv.Server.pdb
 /home/stlr/RiderProjects/conv/conv.Server/obj/Debug/net10.0/conv.Server.genruntimeconfig.cache
 /home/stlr/RiderProjects/conv/conv.Server/obj/Debug/net10.0/ref/conv.Server.dll
+/home/stlr/RiderProjects/conv/conv.Server/obj/Debug/net10.0/conv.Server.sourcelink.json

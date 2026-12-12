@@ -148,3 +148,9 @@
 /home/stlr/RiderProjects/conv/conv.Tests/obj/Debug/net10.0/conv.Tests.pdb
 /home/stlr/RiderProjects/conv/conv.Tests/obj/Debug/net10.0/conv.Tests.genruntimeconfig.cache
 /home/stlr/RiderProjects/conv/conv.Tests/obj/Debug/net10.0/ref/conv.Tests.dll
+/home/stlr/RiderProjects/conv/conv.Tests/bin/Debug/net10.0/Castle.Core.dll
+/home/stlr/RiderProjects/conv/conv.Tests/bin/Debug/net10.0/Moq.dll
+/home/stlr/RiderProjects/conv/conv.Tests/bin/Debug/net10.0/System.Diagnostics.EventLog.dll
+/home/stlr/RiderProjects/conv/conv.Tests/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Diagnostics.EventLog.Messages.dll
+/home/stlr/RiderProjects/conv/conv.Tests/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Diagnostics.EventLog.dll
+/home/stlr/RiderProjects/conv/conv.Tests/obj/Debug/net10.0/conv.Tests.sourcelink.json

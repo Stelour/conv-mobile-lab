@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Caching.Memory;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -15,7 +16,7 @@ app.MapGet("/daily_json.js", () =>
 });
 
 app.MapGet("/archive/{year:int}/{month:int}/{day:int}/daily_json.js",
-    (int year, int month, int day) =>
+    (int year, int month, int day, [FromServices]IMemoryCache cache2) =>
     {
         string path = $"archive/{year:D4}/{month:D2}/{day:D2}/daily_json.js";
 

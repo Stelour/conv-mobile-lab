@@ -12,7 +12,12 @@ using Microsoft.Maui.Storage;
 
 public class MainViewModel : BindableObject
 {
-    private readonly CurrencyService _currencyService = new();
+    private readonly ICurrencyService _currencyService;
+
+    public MainViewModel(ICurrencyService currencyService)
+    {
+        _currencyService = currencyService;
+    }
 
     public ObservableCollection<Currency> Currencies { get; } = new();
 
@@ -39,12 +44,9 @@ public class MainViewModel : BindableObject
     private ExchangeRates? _loadedRates;
     
     
-    public decimal ConvertCurrency(
-        decimal amount, Currency from, Currency to)
+    public decimal ConvertCurrency(decimal amount, Currency from, Currency to)
     {
-        return amount
-               * (from.Value / from.Nominal)
-               / (to.Value / to.Nominal);
+        return amount * (from.Value / from.Nominal) / (to.Value / to.Nominal);
     }
     
 

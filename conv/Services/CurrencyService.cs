@@ -5,7 +5,12 @@ using conv.Models;
 
 namespace conv.Services;
 
-public class CurrencyService
+public interface ICurrencyService
+{
+    Task<ExchangeRates> GetRatesAsync(DateTime date);
+}
+
+public class CurrencyService : ICurrencyService
 {
     private static readonly HttpClient _client = new();
 
