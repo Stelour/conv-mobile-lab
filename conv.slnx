@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="conv.Server/conv.Server.csproj" />
+  <Project Path="conv.Tests/conv.Tests.csproj" />
+  <Project Path="conv/conv.csproj" />
+</Solution>

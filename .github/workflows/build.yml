@@ -1,0 +1,43 @@
+name: Build .NET MAUI Android
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Install MAUI workload
+        run: dotnet workload install maui-android
+
+      - name: Run tests
+        run: dotnet test conv.Tests/conv.Tests.csproj -c Release
+
+      - name: Build server
+        run: dotnet build conv.Server/conv.Server.csproj -c Release
+
+      - name: Publish Android Release
+        run: >
+          dotnet publish conv/conv.csproj
+          -c Release
+          -f net10.0-android
+          -p:AndroidKeyStore=false
+          -p:AndroidPackageFormats=apk
+          -o ./publish
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: conv-android
+          path: ./publish/*-Signed.apk
+          if-no-files-found: error
